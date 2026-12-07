@@ -1,0 +1,38 @@
+:root {
+  font-family: "Cinzel", "Inter", serif;
+  line-height: 1.5;
+
+  --fondo: #09080d;
+  --panel: rgba(15, 10, 20, 0.75);
+  --violeta: #8f5cff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background: var(--fondo);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Glow general suave */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle, rgba(255,255,255,0.03), transparent 70%);
+  filter: blur(60px);
+  pointer-events: none;
+  z-index: 0;
+}
